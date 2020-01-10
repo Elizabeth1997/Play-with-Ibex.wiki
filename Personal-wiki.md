@@ -4,6 +4,8 @@ I try to run the main.py file of [ppi example](https://github.com/lightaime/deep
 <br>
 Below is the content I exactly copy from the [deepgcn_env_install.sh](https://github.com/lightaime/deep_gcns_torch/blob/master/deepgcn_env_install.sh), which is used to create a new environment and some necessary extensional modules by conda.
 
+***
+
 source ~/.bashrc
 <br> 
 export PATH=/usr/local/cuda-10.0/bin:$PATH
@@ -32,4 +34,6 @@ pip install requests
 <br>
 pip install tqdm
 
-However, if you wanna run the code on the remote server
+***
+
+However, if you wanna run the code on the remote server, you need to be carefully cause there are several commands you should modify for running the code successfully.
