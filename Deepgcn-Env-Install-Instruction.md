@@ -37,4 +37,4 @@ pip install tqdm
 ***
 
 However, if you wanna run the code on the remote server, you need to be carefully cause there are several commands you should modify for running the code successfully.
-The instruction which has been modified and can makes a successful installation is available .
+The instruction which has been modified and can makes a successful installation is available [here](https://github.com/Elizabeth1997/Play-with-Ibex/blob/master/deepgcn_env_install.sh).
