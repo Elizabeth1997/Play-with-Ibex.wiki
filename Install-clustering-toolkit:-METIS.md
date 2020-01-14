@@ -32,7 +32,7 @@ download in ~ directory [Cmake](https://cmake.org/download/)
 
 `./bootstrap --prefix=/usr/local` # in my case, this command should be ./bootstrap --prefix=~/.local
 
-`_make -j$(nproc)_`
+`make -j$(nproc)`
 
 `make install`
 
@@ -47,10 +47,14 @@ cd build/Linux-x86_64 && cmake /home/xiongc/metis-5.1.0 -DCMAKE_VERBOSE_MAKEFILE
 /bin/sh: cmake: command not found`
 
 So I run the commands by myself:
-cd ~/metis-5.1.0/build
-mkdir Linux-x86_64
-cd Linux-x86_64
-/home/xiongc/.local/bin/cmake /home/xiongc/metis-5.1.0 -DCMAKE_VERBOSE_MAKEFILE=1 -DGKLIB_PATH=/home/xiongc/metis-5.1.0/GKlib -DCMAKE_INSTALL_PREFIX=/home/xiongc/.local/ -DSHARED=1
+
+`cd ~/metis-5.1.0/build`
+
+`mkdir Linux-x86_64`
+
+`cd Linux-x86_64`
+
+`/home/xiongc/.local/bin/cmake /home/xiongc/metis-5.1.0 -DCMAKE_VERBOSE_MAKEFILE=1 -DGKLIB_PATH=/home/xiongc/metis-5.1.0/GKlib -DCMAKE_INSTALL_PREFIX=/home/xiongc/.local/ -DSHARED=1`
 
 then succeed! 
 
