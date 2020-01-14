@@ -65,3 +65,15 @@ then succeed!
 
 Finish!
 Try with importing metis!
+
+install networkx
+
+In networkx-2.4 version, the Graph object doesn't have node attribute. 
+
+Error
+
+`AttributeError: 'Graph' object has no attribute 'node'`
+
+Thus, install networkx-2.3 by
+
+`pip install networkx==2.3`
