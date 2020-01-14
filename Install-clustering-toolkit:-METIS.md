@@ -63,6 +63,12 @@ then succeed!
 4) `make install`
 5) `export METIS_DLL=~/.local/lib/libmetis.so` # in my case `export METIS_DLL=/home/xiongc/.local/lib/libmetis.so` I should use the whole full path instead of ~
 
+However, if I run the python script on my local Pycharm using SSH remote interpreter, I have to add these two lines of code in the beginning 
+
+`import os`
+
+`os.environ['METIS_DLL'] = '/home/xiongc/.local/lib/libmetis.so'`
+
 Finish!
 Try with importing metis!
 
