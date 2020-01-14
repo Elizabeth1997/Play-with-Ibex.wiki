@@ -10,9 +10,9 @@ unpack
 
 `tar -xvf metis-5.1.0.tar`
 
-2) cd metis-5.1.0 # enter the directory
+2) `cd metis-5.1.0` # enter the directory
 
-3) make config shared=1 prefix=~/.local/ 
+3) `make config shared=1 prefix=~/.local/ `
 
 when I ran this command, there was an error that is _**cmake: command not found**_
 
@@ -60,8 +60,8 @@ then succeed!
 
 `cd ~/metis-5.1.0/`
 
-4) make install
-5) export METIS_DLL=~/.local/lib/libmetis.so
+4) `make install`
+5) `export METIS_DLL=~/.local/lib/libmetis.so`
 
 Finish!
 Try with importing metis!
