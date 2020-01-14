@@ -61,7 +61,7 @@ then succeed!
 `cd ~/metis-5.1.0/`
 
 4) `make install`
-5) `export METIS_DLL=~/.local/lib/libmetis.so`
+5) `export METIS_DLL=~/.local/lib/libmetis.so` # in my case `export METIS_DLL=/home/xiongc/.local/lib/libmetis.so` I should use the whole full path instead of ~
 
 Finish!
 Try with importing metis!
