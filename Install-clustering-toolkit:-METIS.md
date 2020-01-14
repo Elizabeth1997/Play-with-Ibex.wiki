@@ -3,8 +3,11 @@ however you cannot import metis cause METIS itself is not included with this wra
 you can install metic properly by following the official [installation instruction](https://metis.readthedocs.io/en/latest/) 
 [METIS (official website)](http://glaros.dtc.umn.edu/gkhome/metis/metis/overview)
 1) `Download metis-5.1.0.tar.gz` from [metic download](http://glaros.dtc.umn.edu/gkhome/metis/metis/download) and unpack it
+
 unpack
+
 `gunzip metis-5.1.0.tar.gz`
+
 `tar -xvf metis-5.1.0.tar`
 
 2) cd metis-5.1.0 # enter the directory
