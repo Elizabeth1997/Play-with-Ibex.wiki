@@ -14,4 +14,6 @@ _GPU Memory (per card)_: 32 GB (the largest among all types of GPU architectures
 <br/>
 `#SBATCH --mem=64G` constrains the allocation of CPU memory 
 <br/>
-> A good starting place would be at least as much as the GPU memory they will use. For example: 2 x v100 GPUs would allocate at least `--mem=64G` for the CPUs, as suggested on IBEX website GPU page.
+A good starting place would be at least as much as the GPU memory they will use. For example: 2 x v100 GPUs would allocate at least `--mem=64G` for the CPUs, as suggested on IBEX website GPU page.  
+<br/>
+`--mem` (Specify the real memory required per node), `--mem-per-cpu` and `--mem-per-gpu` options are mutually exclusive, which means they are not allowed to occur simultaneously.
