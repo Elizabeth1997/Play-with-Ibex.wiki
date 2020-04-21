@@ -21,9 +21,12 @@ A good starting place would be at least as much as the GPU memory they will use.
 | Options  | Explanation  |
 | :-------------: | :-------------: |
 | -J, --job-name=\<jobname\> | specify a name for the job allocation |
+| --array=<list> | e.g. --array=1-10 or 1,3,4,8 |
 | --mail-user=\<user\>  | mail notifications on job BEGIN, END and FAIL  |
 | --mem=<size[units]>  | specify the real memory required per node  |
-| --mem-per-cpu=<size[units]>  | Minimum memory required per allocated CPU  |
+| --gres=\<list\> | e.g. --gres=gpu:v100:1, specify GPUs, types and the amount |
+| --cpus-per-task=\<ncpus\> | without this option, the controller will just try to allocate one processor per task|
+| --mem-per-cpu=<size[units]>  | minimum memory required per allocated CPU  |
 
 Linux commands `seff <job_id>` (**check the CPU time and memory usage information**)
 <br/>
