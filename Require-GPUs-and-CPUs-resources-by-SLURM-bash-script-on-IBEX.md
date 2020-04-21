@@ -21,7 +21,7 @@ A good starting place would be at least as much as the GPU memory they will use.
 | Options  | Explanation  |
 | :-------------: | :-------------: |
 | -J, --job-name=\<jobname\> | specify a name for the job allocation |
-| --array=<list> | e.g. --array=1-10 or 1,3,4,8 |
+| --array=\<list\> | e.g. --array=1-10 or 1,3,4,8 |
 | --mail-user=\<user\>  | mail notifications on job BEGIN, END and FAIL  |
 | --mem=<size[units]>  | specify the real memory required per node  |
 | --gres=\<list\> | e.g. --gres=gpu:v100:1, specify GPUs, types and the amount |
