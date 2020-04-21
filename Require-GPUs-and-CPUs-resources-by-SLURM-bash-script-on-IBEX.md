@@ -47,4 +47,8 @@ e.g. seff 10329613. The output is:
 
 
 How to monitor CPUs/GPUs ultilizations using SLURM job script [Deep Learning On IBEX (17, 18 pages)](https://github.com/Elizabeth1997/Play-with-Ibex/blob/master/Deep%20Learning%20Best%20Practices.pdf)  
-For examples of how to insert GPU monitoring into the jobs script see the example [job script](https://github.com/kaust-vislab/horovod-gpu-data-science-project/blob/master/bin/horovod-single-node-job.sbatch) and associated [README](https://github.com/kaust-vislab/horovod-gpu-data-science-project/blob/master/bin/README.md).
+For examples of how to insert GPU monitoring into the jobs script see the example [job script](https://github.com/kaust-vislab/horovod-gpu-data-science-project/blob/master/bin/horovod-single-node-job.sbatch) and associated [README](https://github.com/kaust-vislab/horovod-gpu-data-science-project/blob/master/bin/README.md).  
+[Job ID and environment variables](https://slurm.schedmd.com/job_array.html)  
+`SLURM_ARRAY_JOB_ID` will be set to the first job ID of the array.  
+`SLURM_ARRAY_TASK_ID` will be set to the job array index value.  
+parse argument in python script, --no_of_layers $((SLURM_ARRAY_TASK_ID)) or ${SLURM_ARRAY_TASK_ID}
