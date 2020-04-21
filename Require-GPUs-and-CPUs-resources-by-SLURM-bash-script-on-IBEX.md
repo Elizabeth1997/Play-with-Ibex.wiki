@@ -24,3 +24,21 @@ A good starting place would be at least as much as the GPU memory they will use.
 | --mail-user=\<user\>  | mail notifications on job BEGIN, END and FAIL  |
 | --mem=<size[units]>  | specify the real memory required per node  |
 | --mem-per-cpu=<size[units]>  | Minimum memory required per allocated CPU  |
+
+Linux commands
+`seff <job_id>`
+e.g. seff 10329613
+The output is:
+
+> Job ID: 10329613
+> Array Job ID: 10329613_3
+> Cluster: dragon
+> User/Group: xiongc/g-xiongc
+> State: RUNNING
+> Cores: 1
+> CPU Utilized: 00:00:00
+> CPU Efficiency: 0.00% of 00:52:15 core-walltime
+> Job Wall-clock time: 00:52:15
+> Memory Utilized: 0.00 MB (estimated maximum)
+> Memory Efficiency: 0.00% of 32.00 GB (32.00 GB/node)
+> WARNING: Efficiency statistics may be misleading for RUNNING jobs.
