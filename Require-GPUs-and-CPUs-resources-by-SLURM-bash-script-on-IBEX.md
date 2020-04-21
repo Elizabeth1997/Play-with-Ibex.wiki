@@ -20,7 +20,7 @@ A good starting place would be at least as much as the GPU memory they will use.
 
 | Options  | Explanation  |
 | :-------------: | :-------------: |
-| -J, --job-name=<jobname> | specify a name for the job allocation |
+| -J, --job-name=\<jobname\> | specify a name for the job allocation |
 | --mail-user=<user>  | mail notifications on job BEGIN, END and FAIL  |
 | --mem=<size[units]>  | specify the real memory required per node  |
 | --mem-per-cpu=<size[units]>  | Minimum memory required per allocated CPU  |
