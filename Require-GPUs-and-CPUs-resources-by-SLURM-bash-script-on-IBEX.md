@@ -45,6 +45,6 @@ e.g. seff 10329613. The output is:
 > Memory Efficiency: 0.00% of 32.00 GB (32.00 GB/node)  
 > WARNING: Efficiency statistics may be misleading for RUNNING jobs.
 
-<br\>
+
 How to monitor CPUs/GPUs ultilizations using SLURM job script [Deep Learning On IBEX (17, 18 pages)](https://github.com/Elizabeth1997/Play-with-Ibex/blob/master/Deep%20Learning%20Best%20Practices.pdf)  
 For examples of how to insert GPU monitoring into the jobs script see the example [job script](https://github.com/kaust-vislab/horovod-gpu-data-science-project/blob/master/bin/horovod-single-node-job.sbatch) and associated [README](https://github.com/kaust-vislab/horovod-gpu-data-science-project/blob/master/bin/README.md).
